@@ -7,27 +7,30 @@
       "items": [
         {
           "id": "PNT-001",
-          "name": "Straight Leg Five-Pocket Pants",
-          "price": 890.00,
+          "name": "RIVERMAN DOUBLE KNEE PANTS",
+          "price": 1890.00,
           "sizes": ["XXS", "XS", "S", "M", "L", "XL"],
           "material": "Leather",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/pants1.webp"
         },
         {
           "id": "PNT-002",
           "name": "Flare Jeans",
-          "price": 720.00,
+          "price": 1720.00,
           "sizes": ["XXS", "XS", "S", "M", "L", "XL"],
           "material": "100% Cotton 13oz Japanese Denim",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/pants2.webp"
         },
         {
           "id": "PNT-003",
           "name": "Paint Splatter Denim",
-          "price": 680.00,
+          "price": 1680.00,
           "sizes": ["XS", "S", "M", "L"],
           "material": "Japanese Denim",
-          "in_stock": false
+          "in_stock": false,
+          "image": "./imgs/pants3.webp"
         }
       ]
     },
@@ -37,26 +40,29 @@
         {
           "id": "RNG-001",
           "name": "Silver Signet Ring",
-          "price": 420.00,
+          "price": 2420.00,
           "sizes": ["16", "17", "18", "19", "20", "21"],
           "material": "Sterling Silver",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/ring1.webp"
         },
         {
           "id": "RNG-002",
           "name": "Jeweled Band Ring",
-          "price": 550.00,
+          "price": 1550.00,
           "sizes": ["16", "17", "18", "19"],
           "material": "Sterling Silver with Stones",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/ring2.webp"
         },
         {
           "id": "RNG-003",
           "name": "Stacking Ring Set",
-          "price": 390.00,
+          "price": 2390.00,
           "sizes": ["16", "17", "18"],
           "material": "Sterling Silver",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/ring3.webp"
         }
       ]
     },
@@ -66,26 +72,29 @@
         {
           "id": "HDD-001",
           "name": "Oversized Zip Hoodie",
-          "price": 750.00,
+          "price": 1750.00,
           "sizes": ["S", "M", "L", "XL"],
           "material": "100% Cotton",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/hood1.webp"
         },
         {
           "id": "HDD-002",
           "name": "Distressed Logo Hoodie",
-          "price": 620.00,
+          "price": 1620.00,
           "sizes": ["S", "M", "L", "XL"],
           "material": "Garment-Dyed Cotton",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/hood2.webp"
         },
         {
           "id": "HDD-003",
           "name": "Cropped Zip Hoodie",
-          "price": 690.00,
+          "price": 1690.00,
           "sizes": ["XS", "S", "M", "L"],
           "material": "100% Cotton",
-          "in_stock": false
+          "in_stock": false,
+          "image": "./imgs/hood3.webp"
         }
       ]
     },
@@ -95,26 +104,29 @@
         {
           "id": "LSL-001",
           "name": "Distressed Logo Longsleeve",
-          "price": 480.00,
+          "price": 2480.00,
           "sizes": ["S", "M", "L", "XL"],
           "material": "Garment-Dyed Cotton",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/long1.webp"
         },
         {
           "id": "LSL-002",
           "name": "Graphic Print Longsleeve",
-          "price": 520.00,
+          "price": 1520.00,
           "sizes": ["S", "M", "L"],
           "material": "100% Cotton",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/long2.webp"
         },
         {
           "id": "LSL-003",
           "name": "Cropped Longsleeve",
-          "price": 450.00,
+          "price": 2450.00,
           "sizes": ["XS", "S", "M", "L"],
           "material": "Cotton Jersey",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/long3.webp"
         }
       ]
     },
@@ -124,10 +136,11 @@
         {
           "id": "BLT-001",
           "name": "Jeweled Leather Belt",
-          "price": 980.00,
+          "price": 1980.00,
           "sizes": ["S", "M", "L"],
           "material": "Leather with Hardware",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/belt1.webp"
         },
         {
           "id": "BLT-002",
@@ -135,15 +148,17 @@
           "price": 850.00,
           "sizes": ["S", "M", "L", "XL"],
           "material": "Leather",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/belt2.webp"
         },
         {
           "id": "BLT-003",
           "name": "Classic Leather Belt",
-          "price": 650.00,
+          "price": 2650.00,
           "sizes": ["S", "M", "L"],
           "material": "Italian Leather",
-          "in_stock": false
+          "in_stock": false,
+          "image": "./imgs/belt3.webp"
         }
       ]
     },
@@ -153,10 +168,11 @@
         {
           "id": "BRC-001",
           "name": "Silver Chain Bracelet",
-          "price": 580.00,
+          "price": 1580.00,
           "sizes": ["ONE SIZE"],
           "material": "Sterling Silver",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/brac1.webp"
         },
         {
           "id": "BRC-002",
@@ -164,15 +180,17 @@
           "price": 420.00,
           "sizes": ["ONE SIZE"],
           "material": "Leather with Silver Hardware",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/brac2.webp"
         },
         {
           "id": "BRC-003",
           "name": "Safety Pin Bracelet",
-          "price": 350.00,
+          "price": 1350.00,
           "sizes": ["ONE SIZE"],
           "material": "Silver",
-          "in_stock": true
+          "in_stock": true,
+          "image": "./imgs/brac3.webp"
         }
       ]
     }
